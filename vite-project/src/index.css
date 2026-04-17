@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Inputs */
+input {
+  outline: none;
+}
+
+input:focus {
+  border-color: #667eea;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+}
+
+button:active {
+  transform: scale(0.98);
+}
